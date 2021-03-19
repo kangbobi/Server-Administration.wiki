@@ -6,7 +6,7 @@ edit **/etc/pptpd.conf** and add the following lines:
 
 `remoteip 10.0.0.100-200`
 
-adding users and passwords. Simply add them to /etc/ppp/chap-secrets
+adding users and passwords. Simply add them to **/etc/ppp/chap-secrets**
 
 ![PPTP](https://assets.digitalocean.com/articles/community/PPTP1.png)
 
