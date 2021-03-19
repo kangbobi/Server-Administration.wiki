@@ -12,7 +12,7 @@ adding users and passwords. Simply add them to /etc/ppp/chap-secrets
 
 **Add DNS servers to /etc/ppp/pptpd-options**
 
-***
+
 
 `ms-dns 8.8.8.8`
 
