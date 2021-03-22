@@ -7,3 +7,12 @@ Script mendukung baik IPv4 maupun IPv6
 `chmod +x wireguard-install.sh`
 
 `./wireguard-install.sh`
+
+
+
+Support OS
+    Ubuntu >= 16.04
+    Debian 10
+    Fedora
+    CentOS
+    Arch Linux
