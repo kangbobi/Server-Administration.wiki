@@ -4,7 +4,7 @@ Pertama generate key
 
 `cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys`
 
-download ~/.ssh/id_ssh
+download ~/.ssh/id_rsa
 
 
 di windows client export ke format putty
