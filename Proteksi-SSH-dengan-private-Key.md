@@ -18,7 +18,7 @@ uncomment authorizedkeysfile
 
 restart service ssh
 
-`service restart sshd`
+`service sshd restart` 
 
 download ~/.ssh/id_rsa
 
