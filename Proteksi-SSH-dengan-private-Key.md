@@ -8,8 +8,11 @@ edit sshd_config
 
 `nano /etc/ssh/sshd_config`
 
-set line 
+setting permitrootlogin jadi witout-password
+
 `PermitRootLogin without-password`
+
+uncomment authorizedkeysfile
 
 `AuthorizedKeysFile      .ssh/authorized_keys .ssh/authorized_keys2`
 
