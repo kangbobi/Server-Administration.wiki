@@ -10,6 +10,7 @@ edit sshd_config
 
 set line 
 `PermitRootLogin without-password`
+
 `AuthorizedKeysFile      .ssh/authorized_keys .ssh/authorized_keys2`
 
 download ~/.ssh/id_rsa
