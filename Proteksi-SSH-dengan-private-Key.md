@@ -16,6 +16,10 @@ uncomment authorizedkeysfile
 
 `AuthorizedKeysFile      .ssh/authorized_keys .ssh/authorized_keys2`
 
+restart service ssh
+
+`service restart sshd`
+
 download ~/.ssh/id_rsa
 
 
