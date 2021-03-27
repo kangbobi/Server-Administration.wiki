@@ -8,7 +8,7 @@ edit sshd_config
 
 `nano /etc/ssh/sshd_config`
 
-setting permitrootlogin jadi witout-password
+setting permitrootlogin jadi without-password
 
 `PermitRootLogin without-password`
 
