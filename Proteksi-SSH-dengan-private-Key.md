@@ -4,6 +4,14 @@ Pertama generate key
 
 `cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys`
 
+edit sshd_config
+
+`nano /etc/ssh/sshd_config`
+
+set line 
+`PermitRootLogin without-password`
+`AuthorizedKeysFile      .ssh/authorized_keys .ssh/authorized_keys2`
+
 download ~/.ssh/id_rsa
 
 
