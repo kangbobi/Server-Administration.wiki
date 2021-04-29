@@ -1,6 +1,6 @@
-#add-apt-repository ppa:certbot/certbot
-#apt update
-#apt install certbot
+`#add-apt-repository ppa:certbot/certbot`
+`#apt update`
+`#apt install certbot`
 
 //untuk apache
 #apt install python-certbot-apache
