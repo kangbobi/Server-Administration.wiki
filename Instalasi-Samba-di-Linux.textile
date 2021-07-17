@@ -12,6 +12,24 @@ instalasi
 
 <pre><code>/etc/samba# chmod 0777 /opt/sharefolder</code></pre>
 
+#bikin user
+<pre><code>useradd -c "komment apa" -s /sbin/nologin nama_user_apa</code></pre>
+
+#kasih password
+<pre><code>smbpasswd -a nama_user_apa</code></pre>
+
+
+
+#bikin group
+<pre><code>groupadd nama_group</code></pre>
+
+
+#memasukan user ke group tertentu
+<pre><code>usermod -g nama_group nama_user_apa</code></pre>
+
+
+#kasih akses ke user
+<pre><code>chown -R nama_user_apa:nama_group path_yg_mau_sharing</code></pre>
 
 #/etc/samba/smb.conf
 #nama yg akan dishare
