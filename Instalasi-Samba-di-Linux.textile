@@ -32,19 +32,25 @@ instalasi
 <pre><code>chown -R nama_user_apa:nama_group path_yg_mau_sharing</code></pre>
 
 #/etc/samba/smb.conf
-#nama yg akan dishare
+
+#nama yg akan dishare misal [UMUM]
 [UMUM]
 
-encrypt passwords = yes
-server string = public file share
+encrypt passwords = yes #enkripsi password
+server string = public file share #deskripsi
 workgroup = WORKGROUP
 server role = standalone server
 security = user
 smb passwd file = /etc/samba/smbusers
 
+#valid users : ijinkan hanya user tertentu saja yg punya akses
+valid users= nama_user_apa
 map to guest = bad user
 logfile = /var/log/samba/log.%m
+
+#path = aktual path yg mau disharing
 path = /opt/umum
+
 browseable = yes
 writeable = yes
 create mask = 0775
