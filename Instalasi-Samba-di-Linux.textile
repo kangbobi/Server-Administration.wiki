@@ -1,0 +1,50 @@
+instalasi
+
+<pre><code>apt-get update && apt-get -y upgrade</code></pre>
+
+<pre><code>apt-get install samba</code></pre>
+
+<pre><code>root@host:~# /etc/samba# touch smb.conf</code></pre>
+
+<pre><code>root@host:~# /etc/samba# touch smbusers</code></pre>
+
+<pre><code>/etc/samba# mkdir /opt/sharefolder</code></pre>
+
+<pre><code>/etc/samba# chmod 0777 /opt/sharefolder</code></pre>
+
+
+#/etc/samba/smb.conf
+#nama yg akan dishare
+[UMUM]
+
+encrypt passwords = yes
+server string = public file share
+workgroup = WORKGROUP
+server role = standalone server
+security = user
+smb passwd file = /etc/samba/smbusers
+
+map to guest = bad user
+logfile = /var/log/samba/log.%m
+path = /opt/umum
+browseable = yes
+writeable = yes
+create mask = 0775
+directory mask = 0775
+
+[TIM-IT]
+
+encrypt passwords = yes
+server string = public file share
+workgroup = WORKGROUP
+server role = standalone server
+security = user
+smb passwd file = /etc/samba/smbusers
+
+map to guest = bad user
+logfile = /var/log/samba/log.%m
+path = /opt/it
+browseable = yes
+writeable = yes
+create mask = 0775
+directory mask = 0775
