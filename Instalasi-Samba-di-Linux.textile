@@ -31,6 +31,8 @@ instalasi
 #kasih akses ke user
 <pre><code>chown -R nama_user_apa:nama_group path_yg_mau_sharing</code></pre>
 
+
+
 #/etc/samba/smb.conf
 
 #nama yg akan dishare misal [UMUM]
@@ -72,3 +74,11 @@ browseable = yes
 writeable = yes
 create mask = 0775
 directory mask = 0775
+
+
+
+<pre><code>root@host:~#/etc/samba# systemctl enable smbd</code></pre>
+<pre><code>service smbd restart</code></pre>
+<pre><code>service smbd status</code></pre>
+
+
