@@ -40,7 +40,7 @@ encrypt passwords = yes #enkripsi password
 server string = public file share #deskripsi
 workgroup = WORKGROUP
 server role = standalone server
-security = user
+security = user #ijinkan hanya user yg telah didaftarkan
 smb passwd file = /etc/samba/smbusers
 
 #valid users : ijinkan hanya user tertentu saja yg punya akses
