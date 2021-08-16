@@ -1,0 +1,14 @@
+Anda harus meninggalkan domain http://example.com di ProxyPass dan ProxyPassReverse dan membiarkannya sebagai /. Selain itu, Anda harus meninggalkan / di akhir contoh/ ke tempat pengalihan. Juga, saya mengalami beberapa masalah dengan http://example.com vs. http://www.example.com - hanya www yang berfungsi sampai saya membuat ServerName www.example.com, dan ServerAlias ​​example.com. Cobalah yang berikut ini.
+
+<VirtualHost *:80> 
+  ProxyPreserveHost On
+  ProxyRequests Off
+  ServerName www.example.com
+  ServerAlias example.com
+  ProxyPass / http://localhost:8080/example/
+  ProxyPassReverse / http://localhost:8080/example/
+</VirtualHost> 
+
+After you make these changes, add the needed modules and restart apache
+
+sudo a2enmod proxy && sudo a2enmod proxy_http && sudo service apache2 restart
