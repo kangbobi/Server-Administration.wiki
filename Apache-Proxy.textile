@@ -1,5 +1,6 @@
 Anda harus meninggalkan domain http://example.com di ProxyPass dan ProxyPassReverse dan membiarkannya sebagai /. Selain itu, Anda harus meninggalkan / di akhir contoh/ ke tempat pengalihan. Juga, saya mengalami beberapa masalah dengan http://example.com vs. http://www.example.com - hanya www yang berfungsi sampai saya membuat ServerName www.example.com, dan ServerAlias ​​example.com. Cobalah yang berikut ini.
 
+<pre>
 <VirtualHost *:80> 
   ProxyPreserveHost On
   ProxyRequests Off
@@ -8,6 +9,8 @@ Anda harus meninggalkan domain http://example.com di ProxyPass dan ProxyPassReve
   ProxyPass / http://localhost:8080/example/
   ProxyPassReverse / http://localhost:8080/example/
 </VirtualHost> 
+</pre>
+
 
 After you make these changes, add the needed modules and restart apache
 
