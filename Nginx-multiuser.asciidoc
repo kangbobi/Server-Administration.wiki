@@ -3,8 +3,8 @@
 nano /etc/php/7.4/fpm/pool.d/site1.conf
 
 //////////////////->site1.conf
-
-[site1]
++
++[site1]
 user = site1
 group = site1
 listen = /var/run/php7.4-fpm-site1.sock
