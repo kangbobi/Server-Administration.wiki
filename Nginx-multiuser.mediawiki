@@ -1,10 +1,9 @@
 //nginx multiple user and site
 
-nano /etc/php/7.4/fpm/pool.d/site1.conf
+<pre>nano /etc/php/7.4/fpm/pool.d/site1.conf</pre>
 
-//////////////////->site1.conf
-+
-+[site1]
+<pre>
+[site1]
 user = site1
 group = site1
 listen = /var/run/php7.4-fpm-site1.sock
@@ -18,14 +17,15 @@ pm.start_servers = 2
 pm.min_spare_servers = 1
 pm.max_spare_servers = 3
 chdir = /
-
+</pre>
 
 ////////////////////
 
 
-nano /etc/nginx/sites-available/site1
+<pre>nano /etc/nginx/sites-available/site1</pre>
 
 ////////////////////->site1
+<pre>
 
 server {
     listen 80;
@@ -48,7 +48,8 @@ server {
         include fastcgi_params;
     }
 }
+</pre>
 
-
-
+<pre>
 sudo ln -s /etc/nginx/sites-available/site1 /etc/nginx/sites-enabled/site1
+</pre>
