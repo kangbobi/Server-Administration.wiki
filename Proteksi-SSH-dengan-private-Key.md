@@ -11,6 +11,8 @@ edit sshd_config
 setting permitrootlogin jadi without-password
 
 `PermitRootLogin without-password`
+set password autentication to menonaktifkan login using plain text password
+`PasswordAuthentication no`
 
 uncomment authorizedkeysfile
 
