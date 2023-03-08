@@ -12,6 +12,8 @@ systemctl restart openvpn@server.service
 note : 
 **server_X194SFMGqcUxbZkB** is your cert server
 
+revoke your clientname
 remove clientname from /etc/openvpn/easy-rsa/pki/index.txt
+
 
 then recreate ovpn client
