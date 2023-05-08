@@ -1,10 +1,16 @@
 
+//ubuntu
 
 `#add-apt-repository ppa:certbot/certbot`
 
 `#apt update`
 
 `#apt install certbot`
+
+//windows
+
+
+`https://github.com/certbot/certbot/releases/latest/download/certbot-beta-installer-win_amd64_signed.exe`
 
 
 //untuk apache
