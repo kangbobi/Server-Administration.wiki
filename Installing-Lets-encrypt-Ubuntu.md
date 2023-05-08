@@ -17,5 +17,8 @@
 
 `certbot --apache -d contoh.com -d www.contoh.com`
 
+//dns cheleng
+`sudo certbot certonly --manual --preferred-challenges dns -d "*.DOMAIN"`
+
 
 
