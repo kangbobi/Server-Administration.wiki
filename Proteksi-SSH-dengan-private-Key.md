@@ -1,7 +1,7 @@
 Pertama generate key
 
 #ubuntu 22
-ssh-keygen -t ecdsa -b 521
+`ssh-keygen -t ecdsa -b 521`
 
 #ubuntu 20 kebawah
 
