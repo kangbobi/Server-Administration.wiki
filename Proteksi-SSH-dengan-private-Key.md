@@ -1,5 +1,10 @@
 Pertama generate key
 
+#ubuntu 22
+ssh-keygen -t ecdsa -b 521
+
+#ubuntu 20 kebawah
+
 `ssh-keygen -t rsa -b 4096`
 
 `cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys`
