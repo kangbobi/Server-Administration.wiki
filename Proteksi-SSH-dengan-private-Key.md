@@ -7,7 +7,11 @@ ssh-keygen -t ecdsa -b 521
 
 `ssh-keygen -t rsa -b 4096`
 
+#ubuntu 20 kebawah
 `cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys`
+
+#ubuntu 22
+`cat ~/.ssh/id_ecdsa.pub >> ~/.ssh/authorized_keys`
 
 edit sshd_config
 
@@ -15,7 +19,7 @@ edit sshd_config
 
 setting permitrootlogin jadi without-password
 
-`PermitRootLogin without-password`
+`PermitRootLogin prohibit-password`
 set password autentication to menonaktifkan login using plain text password
 `PasswordAuthentication no`
 
