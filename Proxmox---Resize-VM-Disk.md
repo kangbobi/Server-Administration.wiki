@@ -6,3 +6,7 @@
 #Use all the remaining space on the volume group
 
 `lvresize --extents +100%FREE --resizefs /dev/{volume group name}/root`
+
+
+
+ref : https://pve.proxmox.com/wiki/Resize_disks
