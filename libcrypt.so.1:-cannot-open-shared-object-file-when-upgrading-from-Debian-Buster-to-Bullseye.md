@@ -22,11 +22,11 @@ deb [arch=amd64] http://deb.debian.org/debian bullseye-backports main contrib no
 deb-src http://deb.debian.org/debian bullseye-backports main contrib non-free
 And these are the steps that I used to resolve the problem:
 
-$ cd /tmp
-$ apt download libcrypt1
-$ dpkg-deb -x libcrypt1_1%3a4.4.33-2_amd64.deb  .
-$ sudo cp -av lib/x86_64-linux-gnu/* /lib/x86_64-linux-gnu/
-$ sudo apt --fix-broken install
+`$ cd /tmp`
+`$ apt download libcrypt1`
+`$ dpkg-deb -x libcrypt1_1%3a4.4.33-2_amd64.deb  .`
+`$ sudo cp -av lib/x86_64-linux-gnu/* /lib/x86_64-linux-gnu/`
+`$ sudo apt --fix-broken install`
 
 
 https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=993755
