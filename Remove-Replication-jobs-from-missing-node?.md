@@ -1,0 +1,1 @@
+remove manually jobs from the /etc/pve/replication.cfg
