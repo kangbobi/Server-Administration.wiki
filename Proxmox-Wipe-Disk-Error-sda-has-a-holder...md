@@ -1,5 +1,5 @@
-lsblk -> gives you a long ID starting with "ceph-"
-dmsetup remove <ID beginning with "ceph">
+_**lsblk**_ -> gives you a long ID starting with "ceph-"<br/>
+_**dmsetup remove**_ <ID beginning with "ceph">
 
 
 
