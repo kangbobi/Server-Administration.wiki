@@ -37,8 +37,11 @@ vi /etc/issue
 
 ### Verify there aren't any stragglers with the old IP hanging around
 cd /etc
+
 grep -R '192\.168\.1\.' *
+
 cd /var
+
 grep -R '192\.168\.1\.' *
 
 ### Reboot the system to cleanly restart all the networking and services
@@ -81,8 +84,11 @@ vi /etc/issue
 
 ### Verify there aren't any stragglers with the old IP hanging around
 cd /etc
+
 grep -R '192\.168\.1\.' *
+
 cd /var
+
 grep -R '192\.168\.1\.' *
 
 ### Reboot the system to cleanly restart all the networking and services
